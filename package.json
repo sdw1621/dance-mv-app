@@ -1,0 +1,13 @@
+{
+  "name": "dance-mv-maker",
+  "version": "1.0.0",
+  "description": "AI 댄스 뮤비 메이커 - 사진 한 장으로 춤추는 영상 생성 (Claude + Higgsfield MCP)",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "public": true,
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" }
+  ],
+  "functions": {
+    "api/generate.js": { "maxDuration": 60 },
+    "api/upload.js": { "maxDuration": 60 }
+  }
+}
